@@ -255,6 +255,8 @@ Status: HIGH
 ~~~
 
 ---
+**OUTPUT**
+<img width="952" height="258" alt="image" src="https://github.com/user-attachments/assets/a89b018b-8725-4e20-9c98-5076bcd56c89" />
 
 ## Working
 
